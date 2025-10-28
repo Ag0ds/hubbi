@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+dist/
+.cache/
+.vscode/
+.idea/
+.DS_Store
+.env
+.env.*
+!.env.local.example
